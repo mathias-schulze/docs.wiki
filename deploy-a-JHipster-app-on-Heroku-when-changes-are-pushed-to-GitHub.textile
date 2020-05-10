@@ -1,0 +1,4 @@
+* create new app on Heroku and connect it with the GitHub repository
+* enable automatic deploys
+* go to settings and add the BuildPacks for nodejs and Gradle
+* run <pre><code>jhipster heroku</code></pre> (name of app on Heroku must match configured app on Heroku not app name of JHipster app)
